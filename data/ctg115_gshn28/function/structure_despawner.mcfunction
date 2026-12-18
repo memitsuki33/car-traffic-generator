@@ -1,0 +1,4 @@
+setblock ~ ~ ~ minecraft:oak_sign[rotation=0]{Text1:'{"text":"===============","bold":true}',Text2:'{"text":"Remove","color":"black","bold":true,"clickEvent":{"action":"run_command","value":"/fill ~0 ~-3 ~0 ~0 ~-2 ~0 air"}}',Text3:'{"text":"Structure","color":"black","bold":true,"clickEvent":{"action":"run_command","value":"/tellraw @p [\\"\\",{\\"text\\":\\"-- Structure Removed! --\\"}]"}}',Text4:'{"text":"===============","bold":true}'} replace
+setblock ~ ~-3 ~ minecraft:repeating_command_block[facing=up]{Command:"execute positioned ~ ~2.6 ~ as @e[type=armor_stand,name=ctg_base,distance=..2] at @s run tp @e[tag=ctg_car,distance=..2] ~ -1000 ~",auto:1b} replace
+setblock ~ ~-2 ~ minecraft:chain_command_block[facing=up]{Command:"execute positioned ~ ~1.6 ~ run tp @e[type=villager,distance=..2] ~ -1000 ~",auto:1b} replace
+tellraw @p {"text":"-- Car Despawner Placed (Command Blocks) --"}

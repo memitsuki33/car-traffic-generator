@@ -1,0 +1,1 @@
+execute positioned ~ ~2.6 ~ as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_owner_car,tag=ctg_playerdriver,tag=!ctg_garage_cooldown,distance=..2,sort=nearest,limit=1] at @s run function ctg115_gshn28:garage_open

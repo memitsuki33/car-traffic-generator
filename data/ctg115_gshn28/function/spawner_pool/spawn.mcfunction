@@ -1,0 +1,81 @@
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_1,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_1"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_2,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_2"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_3,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_3"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_4,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_4"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_5,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_5"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_6,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_6"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_7,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_7"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_8,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_8"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_9,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_9"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_10,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_10"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_11,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_11"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_12,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_12"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_13,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_13"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_14,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_14"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_15,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_15"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_16,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_16"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_17,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_17"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_18,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_18"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_19,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_19"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_20,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_20"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_21,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_21"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_22,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_22"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_23,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_23"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_24,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_24"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_25,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_25"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_26,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_26"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_27,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_27"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_28,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_28"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_29,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_29"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_30,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_30"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_31,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_31"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_32,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_32"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_33,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_33"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_34,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_34"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_35,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_35"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_36,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_36"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_37,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_37"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_38,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_38"]}
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_39,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_39"]}
+tag @e[type=minecraft:armor_stand,tag=ctg_pool_candidate,distance=..0.25,sort=random,limit=1] add ctg_pool_selected
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_1,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car1
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_2,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car2
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_3,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car3
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_4,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car4
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_5,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car5
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_6,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car6
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_7,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car7
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_8,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car8
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_9,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car9
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_10,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car10
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_11,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car11
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_12,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car12
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_13,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car13
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_14,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car14
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_15,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car15
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_16,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car16
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_17,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car17
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_18,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car18
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_19,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car19
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_20,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car20
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_21,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car21
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_22,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car22
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_23,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car23
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_24,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car24
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_25,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car25
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_26,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car26
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_27,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car27
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_28,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car28
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_29,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car29
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_30,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car30
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_31,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car31
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_32,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car32
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_33,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car33
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_34,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car34
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_35,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car35
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_36,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car36
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_37,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car37
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_38,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car38
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_39,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car39
+scoreboard players operation @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..0.25,limit=1] ctg_spawn_timer = @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..0.25,limit=1] ctg_spawn_int
+kill @e[type=minecraft:armor_stand,tag=ctg_pool_candidate,distance=..0.25]

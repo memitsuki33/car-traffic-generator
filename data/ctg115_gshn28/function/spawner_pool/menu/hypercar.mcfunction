@@ -1,0 +1,6 @@
+execute unless entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run tellraw @s {"text":"No spawner found within 5 blocks.","color":"red"}
+execute unless entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run return 0
+tellraw @s {"text":"Original dark-blue hypercar - click to add or remove it from this spawner.","color":"gold"}
+tellraw @s {"text":"[Back to categories]","color":"yellow","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/menu"}}
+execute positioned as @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5,sort=nearest,limit=1] if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_38,distance=..0.5,limit=1] run tellraw @s {"text":"[x] Dark-blue hypercar (38)","color":"green","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/toggle {vehicle:38}"}}
+execute positioned as @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5,sort=nearest,limit=1] unless entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_38,distance=..0.5,limit=1] run tellraw @s {"text":"[ ] Dark-blue hypercar (38)","color":"gray","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/toggle {vehicle:38}"}}
