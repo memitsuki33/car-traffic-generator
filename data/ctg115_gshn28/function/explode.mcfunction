@@ -1,4 +1,5 @@
 kill @e[type=villager,distance=..2]
+function ctg115_gshn28:clear_vehicle_drops
 kill @e[tag=ctg_car,distance=..2]
 particle minecraft:explosion ~ ~ ~ 1 1 1 0 5
 particle minecraft:lava ~ ~ ~ 1 1 1 0 5

@@ -2,6 +2,8 @@ scoreboard players enable @a ctg_w
 scoreboard players enable @a ctg_s
 scoreboard players enable @a ctg_a
 scoreboard players enable @a ctg_d
+execute as @e[type=minecraft:pig,tag=ctg_bus_passenger_seat] unless data entity @s DeathLootTable run data merge entity @s {DeathLootTable:"minecraft:empty"}
+execute as @e[type=minecraft:pig,tag=ctg_bus_driver_seat] unless data entity @s DeathLootTable run data merge entity @s {DeathLootTable:"minecraft:empty"}
 scoreboard players add #ctg_perf2 ctg_perf_clock 1
 execute if score #ctg_perf2 ctg_perf_clock matches 2.. run scoreboard players set #ctg_perf2 ctg_perf_clock 0
 scoreboard players add #ctg_perf5 ctg_perf_clock 1
@@ -31,4 +33,6 @@ execute if score #ctg_perf5 ctg_perf_clock matches 0 as @e[type=minecraft:armor_
 execute if score #ctg_perf5 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_garage_cooldown] at @s unless entity @e[type=minecraft:armor_stand,tag=ctg_garage_node,distance=..2] run tag @s remove ctg_garage_cooldown
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus] at @s unless score @s ctg_bus_id matches 1.. run function ctg115_gshn28:bus_passenger_seats_spawn
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,scores={ctg_bus_id=1..}] at @s run function ctg115_gshn28:bus_passenger_seats_update
+effect give @e[type=minecraft:pig,tag=ctg_bus_passenger_seat] minecraft:invisibility infinite 0 true
+effect give @e[type=minecraft:pig,tag=ctg_bus_driver_seat] minecraft:invisibility infinite 0 true
 function ctg115_gshn28:bus_passenger_seats_cleanup
