@@ -1,0 +1,2 @@
+summon item ~ ~ ~ {Item: {id: "minecraft:structure_block", count: 1, components: {"minecraft:custom_name": '{"text":"Custom Cars Garage"}', "minecraft:lore": ['"Activate with redstone to place!"'], "minecraft:block_entity_data": {id: "minecraft:structure_block", metadata: "", mirror: "NONE", ignoreEntities: 0b, powered: 0b, seed: 0L, author: "gshn28", rotation: "NONE", posX: 0, mode: "LOAD", posY: 0, sizeX: 19, posZ: 0, integrity: 1.0f, showair: 0b, name: "ccars115_gshn28:setup", sizeY: 8, sizeZ: 19, showboundingbox: 0b}}}}
+

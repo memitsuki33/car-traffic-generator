@@ -13,6 +13,7 @@ scoreboard objectives add gshn28_vehiclehp dummy
 scoreboard objectives add ctg_vehicle_id dummy
 scoreboard objectives add ctg_bus_id dummy
 scoreboard objectives add ctg_bus_seat dummy
+scoreboard objectives add ctg_bus_y dummy
 scoreboard objectives add ctg_pool_toggle dummy
 scoreboard objectives add ctg_spawn_int dummy
 scoreboard objectives add ctg_spawn_timer dummy
@@ -27,6 +28,11 @@ scoreboard players set #ticks40 ctg_spawn_int 40
 scoreboard players set #ticks100 ctg_spawn_int 100
 scoreboard players set #ticks200 ctg_spawn_int 200
 scoreboard players set #ticks600 ctg_spawn_int 600
+scoreboard players set #ticks1200 ctg_spawn_int 1200
+scoreboard players set #ticks3600 ctg_spawn_int 3600
+scoreboard players set #ticks6000 ctg_spawn_int 6000
+scoreboard players set #ticks12000 ctg_spawn_int 12000
+scoreboard players set #ticks18000 ctg_spawn_int 18000
 scoreboard players set #ctg_perf2 ctg_perf_clock 0
 scoreboard players set #ctg_perf5 ctg_perf_clock 0
 scoreboard players set #ctg_perf20 ctg_perf_clock 0
@@ -71,10 +77,4 @@ scoreboard players set #car36 ctg_vehicle_id 36
 scoreboard players set #car37 ctg_vehicle_id 37
 scoreboard players set #car38 ctg_vehicle_id 38
 scoreboard players set #car39 ctg_vehicle_id 39
-tellraw @a [{"text":"=============================================","color":"gold"}]
-tellraw @a {"text":"[ Car Traffic Generator V1.17 - Customized by meMitsuki]\n[Original by Gshn28 - Fixed by Quboss]\n","bold":True,"underlined":true,"color":"yellow","clickEvent":{"action":"open_url","value":"https://www.youtube.com/user/28Gshn"},"hoverEvent":{"action":"show_text","value":"Original datapack by Gshn28; fixed by Quboss; customized by meMitsuki."}}
-tellraw @a [{"text":"               Datapack loaded succesfully!\n","color":"white"}]
-tellraw @a [{"text":"              [Get the Spawn Eggs]\n","color":"yellow","bold":true,"clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:eggs"}}]
-tellraw @a [{"text":"                     [Get Cars]\n","color":"gold","bold":true,"clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:cars"}}]
-tellraw @a [{"text":"               Click here for more information \n                and commands in my channel!","color":"gold","clickEvent":{"action":"open_url","value":"https://www.youtube.com/user/28Gshn"},"hoverEvent":{"action":"show_text","value":"Click me!"}}]
-tellraw @a [{"text":"=============================================","color":"gold"}]
+function ctg115_gshn28:merged_setup_info

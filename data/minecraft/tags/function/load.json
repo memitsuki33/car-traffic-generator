@@ -1,6 +1,7 @@
 {
     "values":  [
                    "ctg115_gshn28:setup",
-                   "trains115_gshn28:setup"
+                   "trains115_gshn28:setup",
+                   "ccars115_gshn28:setup"
                ]
 }

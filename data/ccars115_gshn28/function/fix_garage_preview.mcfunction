@@ -1,0 +1,11 @@
+execute as @e[type=minecraft:armor_stand,name=CCar_Scanner] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar1] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar2] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar3] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar4] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar5] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar6] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar7] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar8] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar9] run function ccars115_gshn28:hide_scanner
+execute as @e[type=minecraft:armor_stand,tag=Ccar10] run function ccars115_gshn28:hide_scanner

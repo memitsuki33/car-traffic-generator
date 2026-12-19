@@ -15,5 +15,6 @@ tellraw @s {"text":"[Vans]","color":"yellow","clickEvent":{"action":"run_command
 tellraw @s {"text":"[Trucks, bus, and heavy truck]","color":"yellow","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/menu/truck"}}
 tellraw @s {"text":"[Dark-blue hypercar]","color":"aqua","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/menu/hypercar"}}
 tellraw @s {"text":"[Spawn interval]","color":"aqua","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/menu/timing"}}
+tellraw @s {"text":"[AI traffic settings]","color":"aqua","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/ai_menu"}}
 tellraw @s {"text":"[Clear pool]","color":"red","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/clear"}}
 tellraw @s {"text":"[Reset vehicle pool to default: IDs 1-36]","color":"green","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/reset"}}

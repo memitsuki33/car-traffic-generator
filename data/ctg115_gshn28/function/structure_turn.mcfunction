@@ -1,6 +1,6 @@
 tag @a[tag=ctg_turn_placer] remove ctg_turn_placer
 tag @p add ctg_turn_placer
-execute unless block ~ ~-3 ~ minecraft:repeating_command_block{CustomName:'"ctg_turn_cb"'} run setblock ~ ~-3 ~ minecraft:repeating_command_block{CustomName:'{"text":"ctg_turn_cb"}',Command:"execute positioned ~ ~2.6 ~ as @e[type=armor_stand,name=ctg_base,tag=!ctg_just_turned,tag=!ctg_playerdriver,distance=..1.2] at @s run function ctg115_gshn28:random_turn",auto:1b} replace
+setblock ~ ~-3 ~ minecraft:repeating_command_block{CustomName:'{"text":"ctg_turn_cb"}',Command:"execute positioned ~ ~2.6 ~ as @e[type=armor_stand,name=ctg_base,tag=!ctg_just_turned,tag=!ctg_playerdriver,distance=..1.2] at @s run function ctg115_gshn28:turn_trigger",auto:1b} replace
 setblock ~ ~ ~ minecraft:oak_sign[rotation=0]{Text1:'{"text":"===============","bold":true}',Text2:'{"text":"Remove","color":"black","bold":true,"clickEvent":{"action":"run_command","value":"/fill ~0 ~-3 ~0 ~0 ~-3 ~0 air"}}',Text3:'{"text":"Structure","color":"black","bold":true,"clickEvent":{"action":"run_command","value":"/kill @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..2]"}}',Text4:'{"text":"===============","bold":true}'} replace
 tag @s remove ctg_turn_set
 tag @s remove ctg_turn_dir_south

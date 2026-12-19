@@ -1,0 +1,19 @@
+particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~ ~ ~ 0 0 0 0 1
+execute if entity @s[y_rotation=-22.5..22.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0 ~ ~0.4 0 0 0 0 1
+execute if entity @s[y_rotation=-22.5..22.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0 ~ ~0.8 0 0 0 0 1
+execute if entity @s[y_rotation=22.5..67.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~-0.283 ~ ~0.283 0 0 0 0 1
+execute if entity @s[y_rotation=22.5..67.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~-0.566 ~ ~0.566 0 0 0 0 1
+execute if entity @s[y_rotation=67.5..112.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~-0.4 ~ ~0 0 0 0 0 1
+execute if entity @s[y_rotation=67.5..112.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~-0.8 ~ ~0 0 0 0 0 1
+execute if entity @s[y_rotation=112.5..157.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~-0.283 ~ ~-0.283 0 0 0 0 1
+execute if entity @s[y_rotation=112.5..157.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~-0.566 ~ ~-0.566 0 0 0 0 1
+execute if entity @s[y_rotation=157.5..180] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0 ~ ~-0.4 0 0 0 0 1
+execute if entity @s[y_rotation=157.5..180] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0 ~ ~-0.8 0 0 0 0 1
+execute if entity @s[y_rotation=-180..-157.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0 ~ ~-0.4 0 0 0 0 1
+execute if entity @s[y_rotation=-180..-157.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0 ~ ~-0.8 0 0 0 0 1
+execute if entity @s[y_rotation=-157.5..-112.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0.283 ~ ~-0.283 0 0 0 0 1
+execute if entity @s[y_rotation=-157.5..-112.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0.566 ~ ~-0.566 0 0 0 0 1
+execute if entity @s[y_rotation=-112.5..-67.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0.4 ~ ~0 0 0 0 0 1
+execute if entity @s[y_rotation=-112.5..-67.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0.8 ~ ~0 0 0 0 0 1
+execute if entity @s[y_rotation=-67.5..-22.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0.283 ~ ~0.283 0 0 0 0 1
+execute if entity @s[y_rotation=-67.5..-22.5] run particle minecraft:dust{color:[1.0,0.5,0.0],scale:0.5} ~0.566 ~ ~0.566 0 0 0 0 1

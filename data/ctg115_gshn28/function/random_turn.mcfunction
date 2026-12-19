@@ -1,4 +1,5 @@
 execute if entity @s[tag=ctg_playerdriver] run return 0
+execute if entity @s[tag=ctg_bus] run return 0
 execute unless entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run return 0
 tag @e[type=minecraft:armor_stand,tag=ctg_turn_node,name=ctg_turn_south,distance=..3] add ctg_turn_direction
 tag @e[type=minecraft:armor_stand,tag=ctg_turn_node,name=ctg_turn_south,tag=!ctg_turn_dir_south,distance=..3] add ctg_turn_dir_south
@@ -37,5 +38,6 @@ execute if entity @e[type=minecraft:armor_stand,tag=ctg_turn_chosen,tag=ctg_turn
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_turn_chosen,tag=ctg_turn_dir_southeast] as @e[type=armor_stand,tag=ctg_car,distance=..2] run data merge entity @s {Pose:{Head:[0.1f,315f,0f]}}
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_turn_chosen,tag=ctg_turn_dir_southeast] at @e[type=minecraft:armor_stand,tag=ctg_turn_chosen,limit=1] align xz run tp @s ~0.5 ~1 ~0.5 -45 0
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_turn_chosen,tag=ctg_turn_direction] run tag @s add ctg_just_turned
+execute as @e[type=item_display,tag=ctg_car,distance=..2] store result entity @s Rotation[0] float 1 run data get entity @e[type=armor_stand,name=ctg_base,limit=1,distance=..1] Rotation[0]
 tag @e[tag=ctg_turn_chosen] remove ctg_turn_chosen
 tag @e[tag=ctg_turn_anchor] remove ctg_turn_anchor

@@ -17,11 +17,14 @@ execute as @e[type=minecraft:armor_stand,name=ctg_model,tag=ctg_water] at @s run
 execute as @e[type=minecraft:armor_stand,name=ctg_base,scores={gshn28_vehiclehp=..0}] at @s run function ctg115_gshn28:explode
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_water] at @s run function ctg115_gshn28:driver
 execute as @e[type=minecraft:minecart,name=ctg_seat] run data merge entity @s {CustomNameVisible:0b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
-execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_just_turned,tag=!ctg_playerdriver] at @s if entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run function ctg115_gshn28:random_turn
+execute as @e[type=minecraft:minecart,tag=ctg_bus_passenger_seat] run data merge entity @s {CustomName:'{"text":""}',CustomNameVisible:0b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
+execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_bus,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s if entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run function ctg115_gshn28:random_turn
+execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s if entity @e[type=minecraft:armor_stand,tag=ctg_bus_turn_node,distance=..2] run function ctg115_gshn28:bus_random_turn
 execute as @e[type=minecraft:bat,name=ctg_removecar] at @s run function ctg115_gshn28:player_despawn
 execute as @e[type=minecraft:bat,tag=ctg_structure] at @s run function ctg115_gshn28:structure_trigger
 execute as @e[type=minecraft:armor_stand,tag=ctg_spawner_config] at @s unless block ~ ~ ~ minecraft:repeating_command_block{CustomName:'"ctg_spawn_north"'} unless block ~ ~ ~ minecraft:repeating_command_block{CustomName:'"ctg_spawn_south"'} unless block ~ ~ ~ minecraft:repeating_command_block{CustomName:'"ctg_spawn_east"'} unless block ~ ~ ~ minecraft:repeating_command_block{CustomName:'"ctg_spawn_west"'} run kill @s
 execute as @a[nbt={SelectedItem:{id:"minecraft:bat_spawn_egg",components:{"minecraft:custom_name":'{"text":"[Car Turn]","color":"blue","bold":true}'}}}] at @s run function ctg115_gshn28:structure_turnparticles
+execute as @a[nbt={SelectedItem:{id:"minecraft:bat_spawn_egg",components:{"minecraft:custom_name":'{"text":"[Bus Turn]","color":"gold","bold":true}'}}}] at @s run function ctg115_gshn28:structure_bus_turnparticles
 execute as @a[nbt={SelectedItem:{id:"minecraft:bat_spawn_egg",components:{"minecraft:custom_name":'{"text":"[Car Spawner]","color":"blue","bold":true}'}}}] at @s run function ctg115_gshn28:structure_spawnerparticles
 execute if score #ctg_perf5 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base] at @s run function ctg115_gshn28:carcolor_trigger
 execute if score #ctg_perf20 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_aidriver,tag=!ctg_playerdriver] at @s run function ctg115_gshn28:auto_despawn
@@ -29,10 +32,11 @@ execute as @e[type=minecraft:armor_stand,name=ctg_base] at @s run function ctg11
 execute as @e[type=minecraft:armor_stand,name=ctg_base,scores={gshn28_vehiclehp=..149}] at @s if entity @e[type=item,distance=..2,limit=1,nbt={Item:{id:"minecraft:iron_block",count:1}}] run function ctg115_gshn28:repair
 execute as @e[tag=ctg_runover] at @s run function ctg115_gshn28:runover
 execute if score #ctg_perf2 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base] at @s if entity @e[type=minecraft:armor_stand,name=ctg_base,distance=1..3] run scoreboard players set @s gshn28_vehiclehp 0
-execute if score #ctg_perf5 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_just_turned] at @s unless entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run tag @s remove ctg_just_turned
+execute if score #ctg_perf5 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_just_turned,tag=!ctg_bus] at @s unless entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run tag @s remove ctg_just_turned
+execute if score #ctg_perf5 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_just_turned,tag=ctg_bus] at @s unless entity @e[type=minecraft:armor_stand,tag=ctg_bus_turn_node,distance=..2] run tag @s remove ctg_just_turned
 execute if score #ctg_perf5 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_garage_cooldown] at @s unless entity @e[type=minecraft:armor_stand,tag=ctg_garage_node,distance=..2] run tag @s remove ctg_garage_cooldown
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus] at @s unless score @s ctg_bus_id matches 1.. run function ctg115_gshn28:bus_passenger_seats_spawn
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,scores={ctg_bus_id=1..}] at @s run function ctg115_gshn28:bus_passenger_seats_update
-effect give @e[type=minecraft:pig,tag=ctg_bus_passenger_seat] minecraft:invisibility infinite 0 true
+execute as @e[type=minecraft:armor_stand,name=ctg_model,tag=ctg_model8] run function ctg115_gshn28:bus_model_visibility
 effect give @e[type=minecraft:pig,tag=ctg_bus_driver_seat] minecraft:invisibility infinite 0 true
 function ctg115_gshn28:bus_passenger_seats_cleanup
