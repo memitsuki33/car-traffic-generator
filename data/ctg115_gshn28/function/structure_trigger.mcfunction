@@ -7,5 +7,7 @@ execute align xyz positioned ~0.5 ~ ~0.5 if entity @s[name=ctg_bus_turn_structur
 execute align xyz positioned ~0.5 ~ ~0.5 if entity @s[name=ctg_garage_structure] run function ctg115_gshn28:garage
 execute align xyz positioned ~0.5 ~ ~0.5 if entity @s[name=ctg_turn_remove_structure] run function ctg115_gshn28:structure_turn_remove
 execute if entity @s[name=ctg_detect_structure] run function ctg115_gshn28:structure_detect
+execute align xyz positioned ~0.5 ~ ~0.5 if entity @s[name=ctg_prison_structure] run function ctg115_gshn28:structure_prison
+execute align xyz positioned ~0.5 ~ ~0.5 if entity @s[name=ctg_release_prison_structure] run function ctg115_gshn28:structure_release_prison
 tp @s ~ -1000 ~
 kill @s

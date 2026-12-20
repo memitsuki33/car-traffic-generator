@@ -14,6 +14,9 @@ scoreboard objectives add ctg_vehicle_id dummy
 scoreboard objectives add ctg_bus_id dummy
 scoreboard objectives add ctg_bus_seat dummy
 scoreboard objectives add ctg_bus_y dummy
+scoreboard objectives add ctg_wanted dummy
+scoreboard objectives add ctg_busted_timer dummy
+scoreboard objectives add ctg_deaths deathCount
 scoreboard objectives add ctg_pool_toggle dummy
 scoreboard objectives add ctg_spawn_int dummy
 scoreboard objectives add ctg_spawn_timer dummy
@@ -38,6 +41,10 @@ scoreboard players set #ctg_perf5 ctg_perf_clock 0
 scoreboard players set #ctg_perf20 ctg_perf_clock 0
 scoreboard players add #ctg_bus_counter ctg_bus_id 0
 scoreboard players set #ctg_bus_seat_index ctg_bus_seat 0
+scoreboard players set #ctg_detention ctg_busted_timer 1200
+scoreboard players set @a ctg_wanted 0
+scoreboard players set @a ctg_busted_timer 0
+scoreboard players set @a ctg_deaths 0
 scoreboard players set #car1 ctg_vehicle_id 1
 scoreboard players set #car2 ctg_vehicle_id 2
 scoreboard players set #car3 ctg_vehicle_id 3
@@ -77,4 +84,5 @@ scoreboard players set #car36 ctg_vehicle_id 36
 scoreboard players set #car37 ctg_vehicle_id 37
 scoreboard players set #car38 ctg_vehicle_id 38
 scoreboard players set #car39 ctg_vehicle_id 39
+scoreboard players set #car40 ctg_vehicle_id 40
 function ctg115_gshn28:merged_setup_info

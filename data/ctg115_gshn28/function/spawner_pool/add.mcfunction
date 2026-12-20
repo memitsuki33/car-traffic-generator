@@ -1,4 +1,4 @@
-$execute if score #car$(vehicle) ctg_vehicle_id matches 1..39 if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run tag @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5,sort=nearest,limit=1] add ctg_vehicle_$(vehicle)
-$execute if score #car$(vehicle) ctg_vehicle_id matches 1..39 if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run tellraw @s {"text":"Added vehicle $(vehicle) to the nearest spawner pool.","color":"green"}
-$execute if score #car$(vehicle) ctg_vehicle_id matches 1..39 unless entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run tellraw @s {"text":"No spawner found within 5 blocks.","color":"red"}
-$execute unless score #car$(vehicle) ctg_vehicle_id matches 1..39 run tellraw @s {"text":"Invalid vehicle ID. Use a number from 1 to 39.","color":"red"}
+$execute if score #car$(vehicle) ctg_vehicle_id matches 1..40 if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run tag @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5,sort=nearest,limit=1] add ctg_vehicle_$(vehicle)
+$execute if score #car$(vehicle) ctg_vehicle_id matches 1..40 if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run tellraw @s {"text":"Added vehicle $(vehicle) to the nearest spawner pool.","color":"green"}
+$execute if score #car$(vehicle) ctg_vehicle_id matches 1..40 unless entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run tellraw @s {"text":"No spawner found within 5 blocks.","color":"red"}
+$execute unless score #car$(vehicle) ctg_vehicle_id matches 1..40 run tellraw @s {"text":"Invalid vehicle ID. Use a number from 1 to 40.","color":"red"}

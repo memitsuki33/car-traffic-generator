@@ -11,12 +11,22 @@ execute if score #ctg_perf5 ctg_perf_clock matches 5.. run scoreboard players se
 scoreboard players add #ctg_perf20 ctg_perf_clock 1
 execute if score #ctg_perf20 ctg_perf_clock matches 20.. run scoreboard players set #ctg_perf20 ctg_perf_clock 0
 execute as @e[type=villager,tag=ctg_playerspawn] at @s run function ctg115_gshn28:playerspawn_trigger
+execute as @e[type=villager,tag=ctg_police_wanted] at @s run function ctg115_gshn28:police_wanted_set
+execute as @e[type=villager,tag=ctg_police_wanted_remove] at @s run function ctg115_gshn28:police_wanted_remove_one
+execute as @a at @s run function ctg115_gshn28:police_wanted_tick
+execute as @a[scores={ctg_deaths=1..}] at @s run function ctg115_gshn28:police_busted_check
+execute as @a[scores={ctg_busted_timer=1..}] run scoreboard players remove @s ctg_busted_timer 1
+execute as @a[scores={ctg_busted_timer=0},tag=ctg_busted] run function ctg115_gshn28:police_release
+execute as @e[type=armor_stand,name=ctg_base,tag=ctg_police_car] at @s unless entity @p[tag=ctg_wanted,distance=..120] run function ctg115_gshn28:police_car_despawn
+execute as @a[tag=ctg_wanted] at @s unless entity @e[type=armor_stand,name=ctg_base,tag=ctg_police_car,distance=..80,limit=1] positioned ^ ^ ^50 run function ctg115_gshn28:police_car_spawn
+execute as @e[type=skeleton,tag=ctg_police] at @s if entity @p[tag=ctg_wanted,distance=32..47] run function ctg115_gshn28:police_officer_respawn
 execute as @e[type=rabbit,tag=ctg_aiturn] at @s run function ctg115_gshn28:ai_turntrigger
 execute if score #ctg_perf5 ctg_perf_clock matches 0 as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_water] at @s run function ctg115_gshn28:water_test
 execute as @e[type=minecraft:armor_stand,name=ctg_model,tag=ctg_water] at @s run function ctg115_gshn28:water
 execute as @e[type=minecraft:armor_stand,name=ctg_base,scores={gshn28_vehiclehp=..0}] at @s run function ctg115_gshn28:explode
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_water] at @s run function ctg115_gshn28:driver
-execute as @e[type=minecraft:minecart,name=ctg_seat] run data merge entity @s {CustomNameVisible:0b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
+execute as @e[type=minecraft:minecart,name=ctg_seat] run data merge entity @s {CustomNameVisible:0b,Invulnerable:0b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
+execute as @e[type=minecraft:minecart,name=ctg_seat] on passengers if entity @s[type=minecraft:villager] run data merge entity @s {Invulnerable:0b,Health:20f,DeathLootTable:"minecraft:empty"}
 execute as @e[type=minecraft:minecart,tag=ctg_bus_passenger_seat] run data merge entity @s {CustomName:'{"text":""}',CustomNameVisible:0b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_bus,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s if entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run function ctg115_gshn28:random_turn
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s if entity @e[type=minecraft:armor_stand,tag=ctg_bus_turn_node,distance=..2] run function ctg115_gshn28:bus_random_turn
