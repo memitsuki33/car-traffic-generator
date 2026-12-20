@@ -39,4 +39,5 @@ execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus] at @s unless
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,scores={ctg_bus_id=1..}] at @s run function ctg115_gshn28:bus_passenger_seats_update
 execute as @e[type=minecraft:armor_stand,name=ctg_model,tag=ctg_model8] run function ctg115_gshn28:bus_model_visibility
 effect give @e[type=minecraft:pig,tag=ctg_bus_driver_seat] minecraft:invisibility infinite 0 true
+effect clear @e[type=minecraft:villager,tag=ctg_bus_ai_driver] minecraft:invisibility
 function ctg115_gshn28:bus_passenger_seats_cleanup
