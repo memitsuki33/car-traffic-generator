@@ -6,11 +6,12 @@ kill @e[type=minecraft:armor_stand,tag=ctg_police_car]
 kill @e[type=minecraft:phantom,tag=ctg_police_heli]
 execute unless score #ctg_police_init ctg_police_cfg matches 1 run scoreboard players set @a ctg_wanted 0
 scoreboard players set #ctg_police_init ctg_police_cfg 1
-execute unless score #ctg_spawn_radius ctg_police_cfg matches 25..40 run scoreboard players set #ctg_spawn_radius ctg_police_cfg 30
+execute unless score #ctg_spawn_radius ctg_police_cfg matches 24..40 run scoreboard players set #ctg_spawn_radius ctg_police_cfg 30
 execute unless score #ctg_despawn_radius ctg_police_cfg matches 40..256 run scoreboard players set #ctg_despawn_radius ctg_police_cfg 80
 execute unless score #ctg_decay_delay ctg_police_cfg matches 1..72000 run scoreboard players set #ctg_decay_delay ctg_police_cfg 900
 execute unless score #ctg_decay_ticks ctg_police_cfg matches 1..72000 run scoreboard players set #ctg_decay_ticks ctg_police_cfg 600
 execute unless score #ctg_siren_volume ctg_police_cfg matches 1..4 run scoreboard players set #ctg_siren_volume ctg_police_cfg 1
+execute unless score #ctg_siren_custom ctg_police_cfg matches 0..1 run scoreboard players set #ctg_siren_custom ctg_police_cfg 0
 execute unless score #ctg_jail_x ctg_police_cfg matches -30000000..30000000 run scoreboard players set #ctg_jail_x ctg_police_cfg 0
 # Jail y=-500 is below the overworld floor, so use a safe configurable default.
 execute unless score #ctg_jail_y ctg_police_cfg matches -30000000..30000000 run scoreboard players set #ctg_jail_y ctg_police_cfg 70
@@ -23,7 +24,9 @@ execute unless score #ctg_hospital_y ctg_police_cfg matches -30000000..30000000 
 execute unless score #ctg_hospital_z ctg_police_cfg matches -30000000..30000000 run scoreboard players set #ctg_hospital_z ctg_police_cfg 0
 execute unless score #ctg_patrol_chance ctg_police_cfg matches 0..100 run scoreboard players set #ctg_patrol_chance ctg_police_cfg 12
 execute unless score #ctg_patrol_max ctg_police_cfg matches 1..5 run scoreboard players set #ctg_patrol_max ctg_police_cfg 3
-execute unless score #ctg_patrol_radius ctg_police_cfg matches 1..80 run scoreboard players set #ctg_patrol_radius ctg_police_cfg 30
+execute unless score #ctg_dispatch_delay ctg_police_cfg matches 60..80 run scoreboard players set #ctg_dispatch_delay ctg_police_cfg 70
+execute if score #ctg_patrol_radius ctg_police_cfg matches 30 run scoreboard players set #ctg_patrol_radius ctg_police_cfg 32
+execute unless score #ctg_patrol_radius ctg_police_cfg matches 24..40 run scoreboard players set #ctg_patrol_radius ctg_police_cfg 32
 scoreboard players operation #ctg_jail_release_y ctg_police_cfg = #ctg_jail_y ctg_police_cfg
 scoreboard players add #ctg_jail_release_y ctg_police_cfg 5
 scoreboard players set #ctg_twenty ctg_police_cfg 20

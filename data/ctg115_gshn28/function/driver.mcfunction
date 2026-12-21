@@ -1,3 +1,5 @@
+execute if entity @s[tag=ctg_police_car] run return 0
+execute if score @s ctg_police_state matches 2 run return 0
 tag @s remove ctg_aidriver
 execute unless score @s ctg_speed matches -4..10 run scoreboard players set @s ctg_speed 0
 execute unless score @s ctg_phys_tick matches 0..20 run scoreboard players set @s ctg_phys_tick 0

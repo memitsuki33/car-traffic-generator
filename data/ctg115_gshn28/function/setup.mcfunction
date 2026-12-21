@@ -6,6 +6,7 @@ scoreboard objectives add ctg_playerrot dummy
 scoreboard objectives add ctg_carrot dummy
 scoreboard objectives add ctg_steer dummy
 scoreboard objectives add ctg_speed dummy
+scoreboard objectives add ctg_car_wait dummy
 scoreboard objectives add ctg_phys_tick dummy
 scoreboard objectives add ctg_carrotgroup dummy
 scoreboard objectives add ctg_playrotgroup dummy
@@ -15,6 +16,9 @@ scoreboard objectives add ctg_bus_id dummy
 scoreboard objectives add ctg_bus_seat dummy
 scoreboard objectives add ctg_bus_y dummy
 scoreboard objectives add ctg_wanted dummy
+scoreboard objectives add ctg_police_hit dummy
+scoreboard objectives add ctg_health dummy
+scoreboard objectives add ctg_health_prev dummy
 scoreboard objectives add ctg_arrest_time dummy
 scoreboard objectives add ctg_busted_timer dummy
 scoreboard objectives add ctg_jail_min dummy
@@ -32,6 +36,14 @@ scoreboard objectives add ctg_spawnflag dummy
 scoreboard objectives add ctg_pcram dummy
 scoreboard objectives add ctg_siren dummy
 scoreboard objectives add ctg_light dummy
+scoreboard objectives add ctg_police_state dummy
+scoreboard objectives add ctg_police_timer dummy
+scoreboard objectives add ctg_police_delay dummy
+scoreboard objectives add ctg_patrol_age dummy
+scoreboard objectives add ctg_wanted_prev dummy
+scoreboard objectives add ctg_pcyaw dummy
+scoreboard objectives add ctg_pctarget dummy
+scoreboard objectives add ctg_pcdelta dummy
 scoreboard objectives add ctg_teleport dummy
 scoreboard objectives add ctg_heli_phase dummy
 scoreboard objectives add ctg_police_cfg dummy

@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "police_damage": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "minecraft:skeleton",
+            "nbt": "{Tags:[\"ctg_police\"]}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ctg115_gshn28:police_player_police_hit"
+  }
+}
