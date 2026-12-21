@@ -1,1 +1,0 @@
-function ctg115_gshn28:police_car_spawn

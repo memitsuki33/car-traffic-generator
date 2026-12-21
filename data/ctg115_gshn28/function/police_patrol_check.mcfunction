@@ -1,0 +1,2 @@
+$execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_patrol] at @s if entity @p[scores={ctg_wanted=1..5},distance=..$(patrol_radius),sort=nearest,limit=1] run function ctg115_gshn28:police_patrol_engage
+execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_car,tag=ctg_from_patrol] at @s unless entity @a[scores={ctg_wanted=1..5},limit=1] run function ctg115_gshn28:police_patrol_return

@@ -1,0 +1,1 @@
+$execute if score @s ctg_spawnflag matches 0 positioned ^ ^ ^$(spawn_radius) if block ~ ~1 ~ #ctg115_gshn28:nonsolid if block ~ ~2 ~ #ctg115_gshn28:nonsolid unless block ~ ~-1 ~ #ctg115_gshn28:nonsolid run function ctg115_gshn28:police_car_place

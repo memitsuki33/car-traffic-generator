@@ -15,8 +15,27 @@ scoreboard objectives add ctg_bus_id dummy
 scoreboard objectives add ctg_bus_seat dummy
 scoreboard objectives add ctg_bus_y dummy
 scoreboard objectives add ctg_wanted dummy
+scoreboard objectives add ctg_arrest_time dummy
 scoreboard objectives add ctg_busted_timer dummy
-scoreboard objectives add ctg_deaths deathCount
+scoreboard objectives add ctg_jail_min dummy
+scoreboard objectives add ctg_jail_sec dummy
+scoreboard objectives add ctg_contact dummy
+scoreboard objectives add ctg_decay dummy
+scoreboard objectives add ctg_pdeaths deathCount
+scoreboard objectives add ctg_wasted_cd dummy
+scoreboard objectives add ctg_dispatch dummy
+scoreboard objectives add ctg_unitcars dummy
+scoreboard objectives add ctg_unitofficers dummy
+scoreboard objectives add ctg_stopcars dummy
+scoreboard objectives add ctg_offtarget dummy
+scoreboard objectives add ctg_spawnflag dummy
+scoreboard objectives add ctg_pcram dummy
+scoreboard objectives add ctg_siren dummy
+scoreboard objectives add ctg_light dummy
+scoreboard objectives add ctg_teleport dummy
+scoreboard objectives add ctg_heli_phase dummy
+scoreboard objectives add ctg_police_cfg dummy
+scoreboard objectives add ctg_patrolrate trigger
 scoreboard objectives add ctg_pool_toggle dummy
 scoreboard objectives add ctg_spawn_int dummy
 scoreboard objectives add ctg_spawn_timer dummy
@@ -41,10 +60,6 @@ scoreboard players set #ctg_perf5 ctg_perf_clock 0
 scoreboard players set #ctg_perf20 ctg_perf_clock 0
 scoreboard players add #ctg_bus_counter ctg_bus_id 0
 scoreboard players set #ctg_bus_seat_index ctg_bus_seat 0
-scoreboard players set #ctg_detention ctg_busted_timer 1200
-scoreboard players set @a ctg_wanted 0
-scoreboard players set @a ctg_busted_timer 0
-scoreboard players set @a ctg_deaths 0
 scoreboard players set #car1 ctg_vehicle_id 1
 scoreboard players set #car2 ctg_vehicle_id 2
 scoreboard players set #car3 ctg_vehicle_id 3
@@ -86,3 +101,4 @@ scoreboard players set #car38 ctg_vehicle_id 38
 scoreboard players set #car39 ctg_vehicle_id 39
 scoreboard players set #car40 ctg_vehicle_id 40
 function ctg115_gshn28:merged_setup_info
+function ctg115_gshn28:police_config

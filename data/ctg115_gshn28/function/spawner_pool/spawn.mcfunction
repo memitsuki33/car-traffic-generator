@@ -1,3 +1,8 @@
+scoreboard players set #ctg_patrol_spawned ctg_police_cfg 0
+execute store result score #ctg_patrol_roll ctg_police_cfg run random value 1..100
+execute if score #ctg_patrol_roll ctg_police_cfg <= #ctg_patrol_chance ctg_police_cfg run function ctg115_gshn28:police_patrol_spawn
+execute if score #ctg_patrol_spawned ctg_police_cfg matches 1 run scoreboard players operation @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..0.25,limit=1] ctg_spawn_timer = @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..0.25,limit=1] ctg_spawn_int
+execute if score #ctg_patrol_spawned ctg_police_cfg matches 1 run return 0
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_1,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_1"]}
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_2,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_2"]}
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_vehicle_3,distance=..0.25,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,NoGravity:1b,Invulnerable:1b,Marker:1b,Tags:["ctg_pool_candidate","ctg_vehicle_3"]}
@@ -78,7 +83,7 @@ execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_ve
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_37,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car37
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_38,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car38
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_39,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car39
-execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_40,distance=..0.25,limit=1] run function ctg115_gshn28:aispawn_car40
+execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_40,distance=..0.25,limit=1] run function ctg115_gshn28:police_patrol_spawn
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=!ctg_vehicle_39,distance=..0.25,limit=1] if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_ai_cars_off,distance=..0.25,limit=1] if entity @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_car,distance=..3,limit=1] run tag @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_car,distance=..3,sort=nearest,limit=1] add ctg_ai_off
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=ctg_vehicle_39,distance=..0.25,limit=1] if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_ai_bus_off,distance=..0.25,limit=1] if entity @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,distance=..3,limit=1] run tag @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,distance=..3,sort=nearest,limit=1] add ctg_ai_off
 execute if entity @e[type=minecraft:armor_stand,tag=ctg_pool_selected,tag=!ctg_vehicle_39,distance=..0.25,limit=1] if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,tag=ctg_ai_cars_off,distance=..0.25,limit=1] if entity @e[type=minecraft:minecart,name=ctg_seat,distance=..3,limit=1] run data remove entity @e[type=minecraft:minecart,name=ctg_seat,distance=..3,sort=nearest,limit=1] Passengers

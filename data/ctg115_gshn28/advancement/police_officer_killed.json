@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "kill_officer": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:skeleton",
+          "nbt": "{Tags:[\"ctg_police\"]}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ctg115_gshn28:police_crime_officer_killed"
+  }
+}

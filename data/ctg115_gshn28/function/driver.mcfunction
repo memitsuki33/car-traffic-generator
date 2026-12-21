@@ -18,5 +18,4 @@ execute if entity @s[tag=ctg_nodriver] run tag @s add ctg_stop
 execute if entity @s[tag=ctg_nodriver] run scoreboard players set @s ctg_speed 0
 execute if entity @s[tag=ctg_nodriver] run scoreboard players set @s ctg_phys_tick 0
 execute if entity @s[tag=ctg_playerdriver] run function ctg115_gshn28:player_movement
-execute if entity @s[tag=ctg_aidriver,tag=!ctg_playerdriver,tag=ctg_police_car] run function ctg115_gshn28:police_car_movement
-execute if entity @s[tag=ctg_aidriver,tag=!ctg_playerdriver,tag=!ctg_police_car] run function ctg115_gshn28:ai_movement
+execute if entity @s[tag=ctg_aidriver,tag=!ctg_playerdriver] run function ctg115_gshn28:ai_movement

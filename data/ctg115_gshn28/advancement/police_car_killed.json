@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "kill_car": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:armor_stand",
+          "nbt": "{Tags:[\"ctg_police_car\"]}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ctg115_gshn28:police_crime_car_killed"
+  }
+}
