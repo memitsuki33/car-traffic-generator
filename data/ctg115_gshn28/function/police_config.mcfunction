@@ -22,8 +22,11 @@ execute unless score #ctg_release_z ctg_police_cfg matches -30000000..30000000 r
 execute unless score #ctg_hospital_x ctg_police_cfg matches -30000000..30000000 run scoreboard players set #ctg_hospital_x ctg_police_cfg 0
 execute unless score #ctg_hospital_y ctg_police_cfg matches -30000000..30000000 run scoreboard players set #ctg_hospital_y ctg_police_cfg 64
 execute unless score #ctg_hospital_z ctg_police_cfg matches -30000000..30000000 run scoreboard players set #ctg_hospital_z ctg_police_cfg 0
-execute unless score #ctg_patrol_chance ctg_police_cfg matches 0..100 run scoreboard players set #ctg_patrol_chance ctg_police_cfg 12
-execute unless score #ctg_patrol_max ctg_police_cfg matches 1..5 run scoreboard players set #ctg_patrol_max ctg_police_cfg 3
+execute unless score #ctg_patrol_defaults_init ctg_police_cfg matches 1 if score #ctg_patrol_chance ctg_police_cfg matches 12 run scoreboard players set #ctg_patrol_chance ctg_police_cfg 20
+execute unless score #ctg_patrol_defaults_init ctg_police_cfg matches 1 if score #ctg_patrol_max ctg_police_cfg matches 3 run scoreboard players set #ctg_patrol_max ctg_police_cfg 2
+execute unless score #ctg_patrol_defaults_init ctg_police_cfg matches 1 run scoreboard players set #ctg_patrol_defaults_init ctg_police_cfg 1
+execute unless score #ctg_patrol_chance ctg_police_cfg matches 0..100 run scoreboard players set #ctg_patrol_chance ctg_police_cfg 20
+execute unless score #ctg_patrol_max ctg_police_cfg matches 1..5 run scoreboard players set #ctg_patrol_max ctg_police_cfg 2
 execute unless score #ctg_dispatch_delay ctg_police_cfg matches 60..80 run scoreboard players set #ctg_dispatch_delay ctg_police_cfg 70
 execute if score #ctg_patrol_radius ctg_police_cfg matches 30 run scoreboard players set #ctg_patrol_radius ctg_police_cfg 32
 execute unless score #ctg_patrol_radius ctg_police_cfg matches 24..40 run scoreboard players set #ctg_patrol_radius ctg_police_cfg 32

@@ -7,6 +7,7 @@ scoreboard objectives add ctg_carrot dummy
 scoreboard objectives add ctg_steer dummy
 scoreboard objectives add ctg_speed dummy
 scoreboard objectives add ctg_car_wait dummy
+scoreboard objectives add ctg_ambient_count dummy
 scoreboard objectives add ctg_phys_tick dummy
 scoreboard objectives add ctg_carrotgroup dummy
 scoreboard objectives add ctg_playrotgroup dummy

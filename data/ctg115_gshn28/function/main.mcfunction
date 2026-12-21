@@ -23,15 +23,15 @@ execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_police_car,score
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_patrol] run data modify entity @s Rotation[1] set value 0.0f
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_car] run data modify entity @s Rotation[1] set value 0.0f
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_water,tag=!ctg_police_car] at @s run function ctg115_gshn28:driver
-execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_aidriver,tag=!ctg_police_car,tag=!ctg_police_patrol,scores={ctg_car_wait=1..120}] run scoreboard players set @s ctg_speed 0
+execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_aidriver,tag=!ctg_police_car,tag=!ctg_police_patrol,scores={ctg_car_wait=1..100}] run scoreboard players set @s ctg_speed 0
 scoreboard players add @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_patrol] ctg_patrol_age 1
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_patrol] at @s run function ctg115_gshn28:police_ground_snap
 execute as @e[type=minecraft:minecart,name=ctg_seat] run data merge entity @s {CustomNameVisible:0b,Invulnerable:1b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
 execute as @e[type=minecraft:minecart,name=ctg_seat] on passengers if entity @s[type=minecraft:villager] run tag @s add ctg_car_ai_driver
 execute as @e[type=minecraft:villager,tag=ctg_car_ai_driver] run data merge entity @s {Invulnerable:0b,DeathLootTable:"minecraft:empty"}
 execute as @e[type=minecraft:minecart,tag=ctg_bus_passenger_seat] run data merge entity @s {CustomName:'{"text":""}',CustomNameVisible:0b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
-execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_bus,tag=!ctg_police_car,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s unless score @s ctg_car_wait matches 1..120 if entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run function ctg115_gshn28:random_turn
-execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s unless score @s ctg_car_wait matches 1..120 if entity @e[type=minecraft:armor_stand,tag=ctg_bus_turn_node,distance=..2] run function ctg115_gshn28:bus_random_turn
+execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_bus,tag=!ctg_police_car,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s unless score @s ctg_car_wait matches 1..100 if entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run function ctg115_gshn28:random_turn
+execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s unless score @s ctg_car_wait matches 1..100 if entity @e[type=minecraft:armor_stand,tag=ctg_bus_turn_node,distance=..2] run function ctg115_gshn28:bus_random_turn
 execute as @e[type=minecraft:bat,name=ctg_removecar] at @s run function ctg115_gshn28:player_despawn
 execute as @e[type=minecraft:bat,tag=ctg_structure] at @s run function ctg115_gshn28:structure_trigger
 execute as @e[type=minecraft:armor_stand,tag=ctg_spawner_config] at @s unless block ~ ~ ~ minecraft:repeating_command_block run kill @s
@@ -90,12 +90,10 @@ execute as @e[type=armor_stand,name=ctg_base,tag=ctg_police_car] at @s run funct
 execute as @e[type=skeleton,tag=ctg_police] at @s run function ctg115_gshn28:police_officer_cleanup
 execute as @e[type=minecraft:phantom,tag=ctg_police_heli] at @s unless entity @p[scores={ctg_wanted=4..5},distance=..128] run kill @s
 execute as @e[type=armor_stand,tag=ctg_roadblock] at @s unless entity @p[scores={ctg_wanted=4..5},distance=..80] run function ctg115_gshn28:police_roadblock_remove
-execute as @a[scores={ctg_wanted=1..5,ctg_police_delay=0}] at @s if score @s ctg_unitcars < @s ctg_wanted run function ctg115_gshn28:police_car_create
-execute as @a[scores={ctg_wanted=4..5}] at @s unless entity @e[type=minecraft:phantom,tag=ctg_police_heli,distance=..80,limit=1] run function ctg115_gshn28:police_heli_create
-execute as @a[scores={ctg_wanted=4..5}] at @s if entity @s[nbt={RootVehicle:{Entity:{CustomName:"{\"text\":\"ctg_base\"}"}}}] unless entity @e[type=armor_stand,tag=ctg_roadblock,distance=..80,limit=1] run function ctg115_gshn28:police_roadblock_create
 execute as @e[type=armor_stand,name=ctg_base,tag=ctg_police_car] at @s run function ctg115_gshn28:police_car_drive
 function ctg115_gshn28:police_unit_count
 function ctg115_gshn28:police_siren_select
+function ctg115_gshn28:police_ambient_tick
 execute as @e[type=skeleton,tag=ctg_police] at @s run function ctg115_gshn28:police_officer_chase
 execute as @e[type=minecraft:phantom,tag=ctg_police_heli] at @s run function ctg115_gshn28:police_heli_orbit
 execute as @a at @s run function ctg115_gshn28:police_arrest_check

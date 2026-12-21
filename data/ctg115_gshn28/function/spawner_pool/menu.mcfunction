@@ -19,4 +19,4 @@ tellraw @s {"text":"[Spawn interval]","color":"aqua","clickEvent":{"action":"run
 tellraw @s {"text":"[AI traffic settings]","color":"aqua","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/ai_menu"}}
 tellraw @s {"text":"[Police patrol settings]","color":"blue","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:police_menu"}}
 tellraw @s {"text":"[Clear pool]","color":"red","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/clear"}}
-tellraw @s {"text":"[Reset vehicle pool to default: IDs 1-36]","color":"green","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/reset"}}
+tellraw @s {"text":"[Reset vehicle pool to default: IDs 1-36 + police cruiser]","color":"green","clickEvent":{"action":"run_command","value":"/function ctg115_gshn28:spawner_pool/reset"}}
