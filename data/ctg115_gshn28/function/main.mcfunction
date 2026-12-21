@@ -22,7 +22,8 @@ execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_car,scores
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_police_car,scores={gshn28_vehiclehp=..0}] at @s run function ctg115_gshn28:explode
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_water,tag=!ctg_police_car] at @s run function ctg115_gshn28:driver
 execute as @e[type=minecraft:minecart,name=ctg_seat] run data merge entity @s {CustomNameVisible:0b,Invulnerable:1b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
-execute as @e[type=minecraft:minecart,name=ctg_seat] on passengers if entity @s[type=minecraft:villager] run data merge entity @s {Invulnerable:0b,DeathLootTable:"minecraft:empty"}
+execute as @e[type=minecraft:minecart,name=ctg_seat] on passengers if entity @s[type=minecraft:villager] run tag @s add ctg_car_ai_driver
+execute as @e[type=minecraft:villager,tag=ctg_car_ai_driver] run data merge entity @s {Invulnerable:0b,DeathLootTable:"minecraft:empty"}
 execute as @e[type=minecraft:minecart,tag=ctg_bus_passenger_seat] run data merge entity @s {CustomName:'{"text":""}',CustomNameVisible:0b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_bus,tag=!ctg_police_car,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s if entity @e[type=minecraft:armor_stand,tag=ctg_turn_node,distance=..1.2] run function ctg115_gshn28:random_turn
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_bus,tag=!ctg_just_turned,tag=!ctg_playerdriver,tag=!ctg_ai_off] at @s if entity @e[type=minecraft:armor_stand,tag=ctg_bus_turn_node,distance=..2] run function ctg115_gshn28:bus_random_turn

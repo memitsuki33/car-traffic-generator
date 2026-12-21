@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "kill_villager": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:villager"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ctg115_gshn28:police_crime_villager_killed"
+  }
+}

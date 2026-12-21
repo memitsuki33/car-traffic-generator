@@ -1,4 +1,9 @@
 execute if entity @s[tag=!ctg_bus] positioned ^ ^ ^4 if entity @e[type=minecraft:armor_stand,name=ctg_base,distance=..2] run tag @s add ctg_stop
+execute if entity @s[tag=!ctg_bus] positioned ^ ^-2 ^5 run function ctg115_gshn28:ai_stop_at_five
+execute if entity @s[tag=!ctg_bus] positioned ^ ^-1 ^5 run function ctg115_gshn28:ai_stop_at_five
+execute if entity @s[tag=!ctg_bus] positioned ^ ^ ^5 run function ctg115_gshn28:ai_stop_at_five
+execute if entity @s[tag=!ctg_bus] positioned ^ ^1 ^5 run function ctg115_gshn28:ai_stop_at_five
+execute if entity @s[tag=!ctg_bus] positioned ^ ^2 ^5 run function ctg115_gshn28:ai_stop_at_five
 execute if entity @s[tag=!ctg_bus] align xyz if block ~ ~-3 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} run tag @s add ctg_stop
 execute if entity @s[tag=!ctg_bus] align xyz if block ~ ~-2 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} run tag @s add ctg_stop
 execute if entity @s[tag=!ctg_bus] run function ctg115_gshn28:bus_traffic_check

@@ -1,7 +1,7 @@
 tag @s remove ctg_aidriver
 execute unless score @s ctg_speed matches -4..10 run scoreboard players set @s ctg_speed 0
 execute unless score @s ctg_phys_tick matches 0..20 run scoreboard players set @s ctg_phys_tick 0
-execute unless entity @s[tag=ctg_ai_off] if entity @e[type=minecart,name=ctg_seat,nbt={Passengers:[{id: "minecraft:villager"}]},distance=..2] run tag @s add ctg_aidriver
+execute unless entity @s[tag=ctg_ai_off] if entity @e[type=minecraft:villager,tag=ctg_car_ai_driver,distance=..2] run tag @s add ctg_aidriver
 execute unless entity @s[tag=ctg_ai_off] if entity @e[type=pig,name=ctg_seat,nbt={Passengers:[{id:"minecraft:villager"}]},distance=..2] run tag @s add ctg_aidriver
 execute unless entity @s[tag=ctg_ai_off] if entity @e[type=villager,tag=ctg_bus_ai_driver,distance=..2] run tag @s add ctg_aidriver
 execute unless entity @s[tag=ctg_ai_off] if entity @s[tag=ctg_bus] run tag @s add ctg_aidriver

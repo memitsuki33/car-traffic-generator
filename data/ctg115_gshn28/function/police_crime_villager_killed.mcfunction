@@ -1,0 +1,2 @@
+function ctg115_gshn28:police_crime_villager_witness_check
+advancement revoke @s only ctg115_gshn28:police_villager_killed
