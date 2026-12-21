@@ -9,3 +9,4 @@ data modify entity @s Rotation[1] set value 0.0f
 function ctg115_gshn28:police_chase_steer
 scoreboard players set @s ctg_speed 7
 function ctg115_gshn28:physics/move
+function ctg115_gshn28:updown

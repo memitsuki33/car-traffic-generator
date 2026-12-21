@@ -25,7 +25,6 @@ execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_car] run d
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=!ctg_water,tag=!ctg_police_car] at @s run function ctg115_gshn28:driver
 execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_aidriver,tag=!ctg_police_car,tag=!ctg_police_patrol,tag=!ctg_bus,scores={ctg_car_wait=1..100}] run scoreboard players set @s ctg_speed 0
 scoreboard players add @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_patrol] ctg_patrol_age 1
-execute as @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_patrol] at @s run function ctg115_gshn28:police_ground_snap
 execute as @e[type=minecraft:minecart,name=ctg_seat] run data merge entity @s {CustomNameVisible:0b,Invulnerable:1b,NoGravity:1b,Motion:[0.0d,0.0d,0.0d]}
 execute as @e[type=minecraft:minecart,name=ctg_seat] on passengers if entity @s[type=minecraft:villager] run tag @s add ctg_car_ai_driver
 execute as @e[type=minecraft:villager,tag=ctg_car_ai_driver] run data merge entity @s {Invulnerable:0b,DeathLootTable:"minecraft:empty"}

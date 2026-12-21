@@ -52,6 +52,7 @@ scoreboard objectives add ctg_heli_phase dummy
 scoreboard objectives add ctg_police_cfg dummy
 scoreboard objectives add ctg_patrolrate trigger
 scoreboard objectives add ctg_pool_toggle dummy
+scoreboard objectives add ctg_police_pool_init dummy
 scoreboard objectives add ctg_spawn_int dummy
 scoreboard objectives add ctg_spawn_timer dummy
 scoreboard objectives add ctg_spawn_on dummy
