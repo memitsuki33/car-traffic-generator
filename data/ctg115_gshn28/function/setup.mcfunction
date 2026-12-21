@@ -16,6 +16,8 @@ scoreboard objectives add ctg_vehicle_id dummy
 scoreboard objectives add ctg_bus_id dummy
 scoreboard objectives add ctg_bus_seat dummy
 scoreboard objectives add ctg_bus_y dummy
+scoreboard objectives add ctg_bus_cfg dummy
+scoreboard objectives add ctg_bus_tick dummy
 scoreboard objectives add ctg_wanted dummy
 scoreboard objectives add ctg_police_hit dummy
 scoreboard objectives add ctg_health dummy
@@ -115,3 +117,4 @@ scoreboard players set #car39 ctg_vehicle_id 39
 scoreboard players set #car40 ctg_vehicle_id 40
 function ctg115_gshn28:merged_setup_info
 function ctg115_gshn28:police_config
+function ctg115_gshn28:bus_config

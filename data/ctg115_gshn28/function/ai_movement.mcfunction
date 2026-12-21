@@ -1,6 +1,7 @@
 execute if entity @s[tag=ctg_police_car] run return 0
 execute if score @s ctg_police_state matches 2 run return 0
 execute if entity @s[tag=ctg_aidriver,tag=!ctg_police_car,tag=!ctg_police_patrol] run function ctg115_gshn28:traffic_wait_tick
+execute if entity @s[tag=ctg_bus] if score @s ctg_car_wait matches 1..100 run tag @s add ctg_stop
 execute if entity @s[tag=!ctg_bus] positioned ^ ^ ^4 if entity @e[type=minecraft:armor_stand,name=ctg_base,distance=..2] run tag @s add ctg_stop
 execute if entity @s[tag=!ctg_bus] positioned ^ ^-2 ^5 run function ctg115_gshn28:ai_stop_at_five
 execute if entity @s[tag=!ctg_bus] positioned ^ ^-1 ^5 run function ctg115_gshn28:ai_stop_at_five
@@ -10,8 +11,11 @@ execute if entity @s[tag=!ctg_bus] positioned ^ ^2 ^5 run function ctg115_gshn28
 execute if entity @s[tag=!ctg_bus] align xyz if block ~ ~-3 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} run tag @s add ctg_stop
 execute if entity @s[tag=!ctg_bus] align xyz if block ~ ~-2 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} run tag @s add ctg_stop
 execute if entity @s[tag=!ctg_bus] run function ctg115_gshn28:bus_traffic_check
-execute if entity @s[tag=ctg_stop] run function ctg115_gshn28:physics/brake
-execute if entity @s[tag=!ctg_stop] unless score @s ctg_car_wait matches 1..100 align xyz unless block ~ ~-3 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} at @s run function ctg115_gshn28:physics/accelerate_ai
+execute if entity @s[tag=ctg_bus] run function ctg115_gshn28:bus_terrain_check
+execute if entity @s[tag=ctg_stop,tag=ctg_bus] run function ctg115_gshn28:physics/brake_bus
+execute if entity @s[tag=ctg_stop,tag=!ctg_bus] run function ctg115_gshn28:physics/brake
+execute if entity @s[tag=!ctg_stop,tag=ctg_bus] unless score @s ctg_car_wait matches 1..100 align xyz unless block ~ ~-3 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} at @s run function ctg115_gshn28:physics/accelerate_ai_bus
+execute if entity @s[tag=!ctg_stop,tag=!ctg_bus] unless score @s ctg_car_wait matches 1..100 align xyz unless block ~ ~-3 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} at @s run function ctg115_gshn28:physics/accelerate_ai
 execute if entity @s[tag=!ctg_stop] unless score @s ctg_car_wait matches 1..100 align xyz unless block ~ ~-3 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} at @s run function ctg115_gshn28:physics/move
 execute if entity @s[tag=!ctg_bus] align xyz if block ~ ~-3 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} run setblock ~ ~-3 ~ minecraft:redstone_block
 execute if entity @s[tag=!ctg_bus] align xyz if block ~ ~-2 ~ minecraft:command_block{CustomName:'"ctg_trigger"'} run setblock ~ ~-2 ~ minecraft:redstone_block

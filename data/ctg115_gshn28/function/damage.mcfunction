@@ -1,3 +1,5 @@
+execute if entity @s[tag=ctg_bus] run function ctg115_gshn28:bus_damage
+execute if entity @s[tag=ctg_bus] run return 0
 execute if entity @e[type=minecraft:tnt,nbt={Fuse:1s},distance=..5] run scoreboard players remove @s gshn28_vehiclehp 150
 execute if entity @e[type=minecraft:arrow,distance=..3] run scoreboard players remove @s gshn28_vehiclehp 5
 execute if entity @e[type=minecraft:arrow,distance=..3] run playsound minecraft:entity.zombie.attack_iron_door ambient @a[distance=..10] ~ ~ ~ 1 1.8

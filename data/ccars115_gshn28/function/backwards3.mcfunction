@@ -1,6 +1,8 @@
 scoreboard players add @e[tag=ccar_wheel,distance=..6,tag=ccar3] ccarwheel 17
 execute as @e[tag=ccar_wheel,distance=..6,tag=ccar3] store result entity @s Pose.Head[1] float 1 run scoreboard players get @s ccarwheel
 scoreboard players set @e[tag=ccar_wheel,distance=..6,tag=ccar3,scores={ccarwheel=361..}] ccarwheel 1
+execute if entity @s[tag=ccar_bus] run function ccars115_gshn28:bus_backwards
+execute if entity @s[tag=ccar_bus] run return 0
 execute if entity @s[scores={ccarspeed=-2..-1}] if block ^ ^1.5 ^-0.25 #ccars115_gshn28:nonsolid as @e[tag=ccar,distance=..6,tag=ccar3] at @s run tp @s ^ ^ ^-0.1
 execute if entity @s[scores={ccarspeed=-4..-3}] if block ^ ^1.5 ^-0.25 #ccars115_gshn28:nonsolid as @e[tag=ccar,distance=..6,tag=ccar3] at @s run tp @s ^ ^ ^-0.2
 execute if entity @s[scores={ccarspeed=-6..-5}] if block ^ ^1.5 ^-0.25 #ccars115_gshn28:nonsolid as @e[tag=ccar,distance=..6,tag=ccar3] at @s run tp @s ^ ^ ^-0.3

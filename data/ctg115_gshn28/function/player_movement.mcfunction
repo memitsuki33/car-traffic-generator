@@ -5,18 +5,23 @@ execute if entity @a[distance=..2.5,scores={ctg_w=1}] run tag @s add ctg_input_f
 execute if entity @a[distance=..2.5,scores={ctg_s=1}] run tag @s add ctg_input_reverse
 execute if entity @a[distance=..4,nbt={RootVehicle:{Entity:{CustomName:"{\"text\":\"ctg_base\"}"}},SelectedItemSlot:0}] run tag @s add ctg_input_forward
 execute if entity @a[distance=..4,nbt={RootVehicle:{Entity:{CustomName:"{\"text\":\"ctg_base\"}"}},SelectedItemSlot:2}] run tag @s add ctg_input_reverse
-execute if entity @s[tag=ctg_input_reverse] run function ctg115_gshn28:physics/brake_reverse
-execute unless entity @s[tag=ctg_input_reverse] if entity @s[tag=ctg_input_forward] run function ctg115_gshn28:physics/accelerate_forward
+execute if entity @s[tag=ctg_input_reverse,tag=ctg_bus] run function ctg115_gshn28:physics/accelerate_reverse_bus
+execute if entity @s[tag=ctg_input_reverse,tag=!ctg_bus] run function ctg115_gshn28:physics/brake_reverse
+execute unless entity @s[tag=ctg_input_reverse] if entity @s[tag=ctg_input_forward,tag=ctg_bus] run function ctg115_gshn28:physics/accelerate_forward_bus
+execute unless entity @s[tag=ctg_input_reverse] if entity @s[tag=ctg_input_forward,tag=!ctg_bus] run function ctg115_gshn28:physics/accelerate_forward
 execute unless entity @s[tag=ctg_input_reverse] unless entity @s[tag=ctg_input_forward] unless entity @a[distance=..4,scores={ctg_a=1}] unless entity @a[distance=..4,scores={ctg_d=1}] run function ctg115_gshn28:physics/coast
 tag @s remove ctg_reverse
 execute if entity @s[scores={ctg_speed=-4..-1}] run tag @s add ctg_reverse
 execute if entity @s[scores={ctg_speed=1..10}] run tag @s remove ctg_stop
 execute if entity @s[scores={ctg_speed=-4..-1}] run tag @s remove ctg_stop
 function ctg115_gshn28:bus_traffic_check
+execute if entity @s[tag=ctg_bus] run function ctg115_gshn28:bus_terrain_check
 execute if entity @s[tag=!ctg_reverse,scores={ctg_speed=0..10}] positioned ^ ^ ^3.1 if entity @e[type=minecraft:armor_stand,name=ctg_base,distance=..3] run tag @s add ctg_stop
 execute if entity @s[tag=ctg_reverse,scores={ctg_speed=-4..-1}] positioned ^ ^ ^-3.1 if entity @e[type=minecraft:armor_stand,name=ctg_base,distance=..3] run tag @s add ctg_stop
-execute if entity @s[tag=ctg_stop,scores={ctg_speed=1..10}] run function ctg115_gshn28:physics/brake
-execute if entity @s[tag=ctg_stop,scores={ctg_speed=-4..-1}] run function ctg115_gshn28:physics/brake
+execute if entity @s[tag=ctg_stop,tag=ctg_bus,scores={ctg_speed=1..10}] run function ctg115_gshn28:physics/brake_bus
+execute if entity @s[tag=ctg_stop,tag=ctg_bus,scores={ctg_speed=-4..-1}] run function ctg115_gshn28:physics/brake_bus
+execute if entity @s[tag=ctg_stop,tag=!ctg_bus,scores={ctg_speed=1..10}] run function ctg115_gshn28:physics/brake
+execute if entity @s[tag=ctg_stop,tag=!ctg_bus,scores={ctg_speed=-4..-1}] run function ctg115_gshn28:physics/brake
 execute if entity @s[tag=!ctg_stop,scores={ctg_speed=-4..-1}] run function ctg115_gshn28:physics/move
 execute if entity @s[tag=!ctg_stop,scores={ctg_speed=1..10}] run function ctg115_gshn28:physics/move
 function ctg115_gshn28:turn
