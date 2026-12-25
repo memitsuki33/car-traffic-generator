@@ -5,6 +5,6 @@ execute if block ^ ^-1 ^ water run particle minecraft:splash ~ ~ ~ 0.5 0.5 0.5 1
 execute if block ^ ^-1 ^ lava run playsound minecraft:entity.generic.splash ambient @a[distance=..10] ~ ~ ~ 10 0.5
 execute if block ^ ^-1 ^ lava run particle minecraft:lava ~ ~ ~ 0.5 0.5 0.5 1 50
 function ctg115_gshn28:clear_vehicle_drops
-kill @e[type=pig,tag=ctg_bus_driver_seat,distance=..1]
+kill @e[type=minecraft:minecart,tag=ctg_bus_driver_seat,distance=..1]
 kill @e[type=minecart,name=ctg_seat,distance=..1]
 kill @e[type=armor_stand,tag=ctg_car,name=!ctg_model,distance=..1]

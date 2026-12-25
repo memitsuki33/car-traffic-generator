@@ -1,15 +1,7 @@
 {
   "criteria": {
     "police_damage": {
-      "trigger": "minecraft:entity_hurt_player",
-      "conditions": {
-        "damage": {
-          "source_entity": {
-            "type": "minecraft:skeleton",
-            "nbt": "{Tags:[\"ctg_police\"]}"
-          }
-        }
-      }
+      "trigger": "minecraft:entity_hurt_player"
     }
   },
   "rewards": {

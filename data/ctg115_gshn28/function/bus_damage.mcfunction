@@ -1,3 +1,4 @@
+execute if entity @s[tag=ctg_player_front,tag=ctg_stop] run return 0
 tag @e[type=minecraft:arrow,tag=ctg_bus_damage_arrow] remove ctg_bus_damage_arrow
 
 execute positioned ^-1.5 ^0.2 ^5 if entity @e[type=minecraft:arrow,distance=..1.5] run tag @e[type=minecraft:arrow,distance=..1.5] add ctg_bus_damage_arrow

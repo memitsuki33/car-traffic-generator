@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "police_hurt_innocent": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "minecraft:player",
+            "team": "ctg_police"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ctg115_gshn28:police_innocent_hurt"
+  }
+}

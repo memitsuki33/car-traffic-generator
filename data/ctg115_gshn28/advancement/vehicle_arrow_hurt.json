@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "arrow_hurt_vehicle_player": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "minecraft:arrow"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ctg115_gshn28:vehicle_arrow_hurt"
+  }
+}

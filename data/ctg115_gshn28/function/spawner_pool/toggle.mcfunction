@@ -14,3 +14,4 @@ $execute if score #car$(vehicle) ctg_vehicle_id matches 25..30 if entity @e[type
 $execute if score #car$(vehicle) ctg_vehicle_id matches 31..37 if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run function ctg115_gshn28:spawner_pool/menu/truck
 $execute if score #car$(vehicle) ctg_vehicle_id matches 38 if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run function ctg115_gshn28:spawner_pool/menu/hypercar
 $execute if score #car$(vehicle) ctg_vehicle_id matches 39 if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run function ctg115_gshn28:spawner_pool/menu/truck
+$execute if score #car$(vehicle) ctg_vehicle_id matches 40 if entity @e[type=minecraft:armor_stand,tag=ctg_spawner_config,distance=..5] run function ctg115_gshn28:spawner_pool/menu/police

@@ -1,3 +1,4 @@
+execute if entity @s[tag=ccar_blocked_front] run return 0
 execute if entity @s[tag=ccar1] run function ccars115_gshn28:backwards1
 execute if entity @s[tag=ccar2] run function ccars115_gshn28:backwards2
 execute if entity @s[tag=ccar3] run function ccars115_gshn28:backwards3

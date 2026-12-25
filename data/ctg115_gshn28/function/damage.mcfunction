@@ -1,3 +1,4 @@
+execute if entity @s[tag=ctg_player_front,tag=ctg_stop] run return 0
 execute if entity @s[tag=ctg_bus] run function ctg115_gshn28:bus_damage
 execute if entity @s[tag=ctg_bus] run return 0
 execute if entity @e[type=minecraft:tnt,nbt={Fuse:1s},distance=..5] run scoreboard players remove @s gshn28_vehiclehp 150

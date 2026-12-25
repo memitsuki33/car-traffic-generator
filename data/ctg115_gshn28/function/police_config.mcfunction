@@ -1,5 +1,6 @@
 kill @e[type=minecraft:skeleton,tag=ctg_police]
 kill @e[type=minecraft:armor_stand,tag=ctg_police_visual]
+kill @e[type=minecraft:villager,tag=ctg_police_villager]
 kill @e[tag=ctg_police_patrol_unit]
 kill @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_police_patrol]
 kill @e[type=minecraft:armor_stand,tag=ctg_police_car]
@@ -11,7 +12,7 @@ execute unless score #ctg_despawn_radius ctg_police_cfg matches 40..256 run scor
 execute unless score #ctg_decay_delay ctg_police_cfg matches 1..72000 run scoreboard players set #ctg_decay_delay ctg_police_cfg 900
 execute unless score #ctg_decay_ticks ctg_police_cfg matches 1..72000 run scoreboard players set #ctg_decay_ticks ctg_police_cfg 600
 execute unless score #ctg_siren_volume ctg_police_cfg matches 1..4 run scoreboard players set #ctg_siren_volume ctg_police_cfg 1
-execute unless score #ctg_siren_custom ctg_police_cfg matches 0..1 run scoreboard players set #ctg_siren_custom ctg_police_cfg 0
+scoreboard players set #ctg_siren_custom ctg_police_cfg 0
 execute unless score #ctg_jail_x ctg_police_cfg matches -30000000..30000000 run scoreboard players set #ctg_jail_x ctg_police_cfg 0
 # Jail y=-500 is below the overworld floor, so use a safe configurable default.
 execute unless score #ctg_jail_y ctg_police_cfg matches -30000000..30000000 run scoreboard players set #ctg_jail_y ctg_police_cfg 70

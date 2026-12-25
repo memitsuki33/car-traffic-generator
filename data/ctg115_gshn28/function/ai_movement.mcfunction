@@ -25,3 +25,6 @@ function ctg115_gshn28:updown
 function ctg115_gshn28:effects
 function ctg115_gshn28:collision
 tag @s remove ctg_stop
+execute if entity @s[tag=ctg_player_front] run tag @s add ctg_stop
+execute if entity @s[tag=ctg_player_front] run scoreboard players set @s ctg_speed 0
+execute if entity @s[tag=ctg_player_front] run return 0

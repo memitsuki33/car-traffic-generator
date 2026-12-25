@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "handcuff_lead": {
+      "trigger": "minecraft:player_interacted_with_entity"
+    }
+  },
+  "rewards": {
+    "function": "ctg115_gshn28:police_handcuff_lead"
+  }
+}

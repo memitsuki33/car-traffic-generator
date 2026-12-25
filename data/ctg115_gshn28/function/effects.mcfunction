@@ -11,5 +11,5 @@ execute if entity @s[tag=ctg_stop,scores={ctg_timer=1..}] run playsound minecraf
 execute if entity @s[tag=ctg_stop,tag=!ctg_bus,scores={ctg_timer=1..}] run item replace entity @e[type=armor_stand,name=ctg_wheels,distance=..1] armor.head with wooden_hoe[custom_model_data=37]
 execute if entity @s[tag=ctg_stop,scores={ctg_timer=1..}] run scoreboard players set @s ctg_timer 0
 execute if entity @s[scores={ctg_timer=-1}] run playsound minecraft:custom.caridle ambient @a[distance=..10]
-particle minecraft:smoke ^-0.6 ^-1 ^-2.4 0 0.5 0 0 1
-stopsound @a[distance=..20] * item.armor.equip_generic
+execute if score #ctg_perf2 ctg_perf_clock matches 0 run particle minecraft:smoke ^-0.6 ^-1 ^-2.4 0 0.5 0 0 1
+execute if score #ctg_perf5 ctg_perf_clock matches 0 run stopsound @a[distance=..20] * item.armor.equip_generic

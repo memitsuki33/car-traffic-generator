@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "police_kills_wanted": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:player",
+          "team": "ctg_wanted"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ctg115_gshn28:police_wanted_killed"
+  }
+}

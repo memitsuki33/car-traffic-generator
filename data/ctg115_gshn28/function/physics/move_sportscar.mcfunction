@@ -1,0 +1,14 @@
+execute if score @s ctg_speed matches 1 run tp @s ^ ^ ^0.1625
+execute if score @s ctg_speed matches 2 run tp @s ^ ^ ^0.325
+execute if score @s ctg_speed matches 3 run tp @s ^ ^ ^0.4875
+execute if score @s ctg_speed matches 4 run tp @s ^ ^ ^0.65
+execute if score @s ctg_speed matches 5 run tp @s ^ ^ ^0.8125
+execute if score @s ctg_speed matches 6 run tp @s ^ ^ ^0.975
+execute if score @s ctg_speed matches 7 run tp @s ^ ^ ^1.1375
+execute if score @s ctg_speed matches 8 run tp @s ^ ^ ^1.3
+execute if score @s ctg_speed matches 9 run tp @s ^ ^ ^1.4625
+execute if score @s ctg_speed matches 10 run tp @s ^ ^ ^1.625
+execute if score @s ctg_speed matches -1 run tp @s ^ ^ ^-0.1625
+execute if score @s ctg_speed matches -2 run tp @s ^ ^ ^-0.325
+execute if score @s ctg_speed matches -3 run tp @s ^ ^ ^-0.4875
+execute if score @s ctg_speed matches -4 run tp @s ^ ^ ^-0.65

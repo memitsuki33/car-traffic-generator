@@ -1,4 +1,5 @@
 execute unless entity @s[tag=ctg_police_car] unless entity @s[tag=ctg_police_patrol] if score @s ctg_car_wait matches 1..100 run return 0
+execute if entity @s[tag=ccar_blocked_front] run return 0
 execute if entity @s[tag=ccar1] run function ccars115_gshn28:forward1
 execute if entity @s[tag=ccar2] run function ccars115_gshn28:forward2
 execute if entity @s[tag=ccar3] run function ccars115_gshn28:forward3

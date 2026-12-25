@@ -57,6 +57,9 @@ scoreboard objectives add ctg_spawn_int dummy
 scoreboard objectives add ctg_spawn_timer dummy
 scoreboard objectives add ctg_spawn_on dummy
 scoreboard objectives add ctg_perf_clock dummy
+scoreboard objectives add ctg_handcuff_timer dummy
+scoreboard objectives add ctg_lead_hold_timer dummy
+scoreboard objectives add ctg_lead_hold_grace dummy
 scoreboard objectives add ctg_w trigger
 scoreboard objectives add ctg_s trigger
 scoreboard objectives add ctg_a trigger
@@ -74,6 +77,9 @@ scoreboard players set #ticks18000 ctg_spawn_int 18000
 scoreboard players set #ctg_perf2 ctg_perf_clock 0
 scoreboard players set #ctg_perf5 ctg_perf_clock 0
 scoreboard players set #ctg_perf20 ctg_perf_clock 0
+scoreboard players add #ctg_officer_cooldown ctg_police_cfg 0
+scoreboard players add #ctg_officer_previous ctg_police_cfg 0
+scoreboard players add #ctg_officer_count ctg_police_cfg 0
 scoreboard players add #ctg_bus_counter ctg_bus_id 0
 scoreboard players set #ctg_bus_seat_index ctg_bus_seat 0
 scoreboard players set #car1 ctg_vehicle_id 1
@@ -119,3 +125,12 @@ scoreboard players set #car40 ctg_vehicle_id 40
 function ctg115_gshn28:merged_setup_info
 function ctg115_gshn28:police_config
 function ctg115_gshn28:bus_config
+team add ctg_police "Police"
+team add ctg_innocent "Innocent"
+team add ctg_wanted "Wanted"
+team modify ctg_police color blue
+team modify ctg_innocent color green
+team modify ctg_wanted color red
+team modify ctg_police friendlyFire false
+team modify ctg_innocent friendlyFire true
+team modify ctg_wanted friendlyFire true

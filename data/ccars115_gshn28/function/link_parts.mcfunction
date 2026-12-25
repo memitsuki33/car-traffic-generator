@@ -1,0 +1,11 @@
+execute if entity @s[tag=ccar1] if entity @e[name=Ccarbase,tag=ccar1,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar1,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar2] if entity @e[name=Ccarbase,tag=ccar2,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar2,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar3] if entity @e[name=Ccarbase,tag=ccar3,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar3,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar4] if entity @e[name=Ccarbase,tag=ccar4,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar4,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar5] if entity @e[name=Ccarbase,tag=ccar5,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar5,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar6] if entity @e[name=Ccarbase,tag=ccar6,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar6,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar7] if entity @e[name=Ccarbase,tag=ccar7,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar7,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar8] if entity @e[name=Ccarbase,tag=ccar8,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar8,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar9] if entity @e[name=Ccarbase,tag=ccar9,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar9,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if entity @s[tag=ccar10] if entity @e[name=Ccarbase,tag=ccar10,distance=..20] run scoreboard players operation @s ccar_vehicle_uid = @e[name=Ccarbase,tag=ccar10,sort=nearest,limit=1,distance=..20] ccar_vehicle_uid
+execute if score @s ccar_vehicle_uid matches 1.. run tag @s add ccar_linked

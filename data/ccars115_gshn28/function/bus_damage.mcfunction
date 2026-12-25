@@ -1,3 +1,4 @@
+execute if entity @s[tag=ccar_blocked_front] run return 0
 tag @e[type=arrow,tag=ccar_bus_damage_arrow] remove ccar_bus_damage_arrow
 execute positioned ^-1.5 ^1.2 ^5 if entity @e[type=arrow,distance=..1.5] run tag @e[type=arrow,distance=..1.5] add ccar_bus_damage_arrow
 execute positioned ^1.5 ^1.5 ^5 if entity @e[type=arrow,distance=..1.5] run tag @e[type=arrow,distance=..1.5] add ccar_bus_damage_arrow

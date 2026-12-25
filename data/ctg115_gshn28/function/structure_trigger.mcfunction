@@ -1,5 +1,6 @@
 execute if entity @s[name=ctg_spawn_structure] run function ctg115_gshn28:structure_spawner
 execute if entity @s[name=ctg_despawn_sctructure] run function ctg115_gshn28:structure_despawner
+execute if entity @s[name=ctg_destroy_all_cars] run function ctg115_gshn28:destroy_all_cars
 execute if entity @s[name=ctg_stop_structure] run function ctg115_gshn28:structure_stop
 execute if entity @s[name=ctg_bus_stop_structure] run function ctg115_gshn28:structure_bus_stop
 execute align xyz positioned ~0.5 ~ ~0.5 if entity @s[name=ctg_turn_structure] run function ctg115_gshn28:structure_turn

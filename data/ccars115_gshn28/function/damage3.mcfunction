@@ -1,3 +1,4 @@
+execute if entity @s[tag=ccar_blocked_front] run return 0
 execute if entity @s[tag=ccar_bus] run function ccars115_gshn28:bus_damage
 execute if entity @s[tag=ccar_bus] run return 0
 execute positioned ^ ^1 ^1 if entity @e[type=arrow,distance=..3] run scoreboard players remove @s vehiclehp 1

@@ -1,4 +1,5 @@
 summon minecraft:skeleton ~ ~ ~ {CustomName:'{"text":"Police Officer"}',CustomNameVisible:0b,PersistenceRequired:1b,Silent:1b,CanPickUpLoot:0b,DeathLootTable:"minecraft:empty",Tags:["ctg_police","ctg_police_officer"],HandItems:[{id:"minecraft:bow",count:1},{}],HandDropChances:[0f,0f],ArmorItems:[{id:"minecraft:chainmail_boots",count:1},{id:"minecraft:chainmail_leggings",count:1},{id:"minecraft:chainmail_chestplate",count:1},{id:"minecraft:chainmail_helmet",count:1}],ArmorDropChances:[0f,0f,0f,0f],Health:30f,attributes:[{id:"minecraft:generic.max_health",base:30},{id:"minecraft:generic.movement_speed",base:0.32}]}
+team join ctg_police @e[type=minecraft:skeleton,tag=ctg_police_officer,distance=..1,sort=nearest,limit=1]
 scoreboard players set @s ctg_spawnflag 1
 scoreboard players set @e[type=minecraft:skeleton,tag=ctg_police,distance=..1,sort=nearest,limit=1] ctg_teleport 0
 effect give @e[type=minecraft:skeleton,tag=ctg_police_officer,distance=..1,sort=nearest,limit=1] minecraft:speed infinite 2 true

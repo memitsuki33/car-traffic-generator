@@ -1,3 +1,4 @@
+execute if score #ctg_officer_cooldown ctg_police_cfg matches 1.. run return 0
 execute unless score @s ctg_police_state matches 2 run return 0
 function ctg115_gshn28:police_in_front
 execute unless entity @s[tag=ctg_police_front] run return 0

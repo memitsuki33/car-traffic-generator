@@ -1,3 +1,5 @@
+execute if entity @s[team=ctg_police] run scoreboard players set @s ctg_wanted 0
+execute if entity @s[team=ctg_police] run return 0
 execute if score @s ctg_wanted matches ..-1 run scoreboard players set @s ctg_wanted 0
 execute if score @s ctg_wanted matches 6.. run scoreboard players set @s ctg_wanted 5
 execute unless entity @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_playerdriver,distance=..4,scores={ctg_speed=6..}] unless entity @e[type=minecraft:armor_stand,name=ctg_base,tag=ctg_playerdriver,distance=..4,scores={ctg_speed=-4..-4}] run scoreboard players add @s ctg_contact 1
